@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Day 6 validation report</title><style>
+body{font:16px/1.55 system-ui,sans-serif;max-width:1020px;margin:48px auto;padding:0 20px;color:#192936}
+h1{line-height:1.1}table{width:100%;border-collapse:collapse} td,th{padding:9px;text-align:left;border-bottom:1px solid #d8e1e8;overflow-wrap:anywhere}
+thead{background:#eff5f7}.pass{color:#0a6651}.fail{color:#991b1b;font-weight:700}
+</style>
+<main><p>CYNARIS · WEEK 2 · DAY 6</p><h1>Weekly stock snapshot validation</h1>
+<p>Great Expectations 1.25.0 · 105 rows in each batch · Baseline 8/8 passed · Injected batch 5/8 passed</p>
+<p>The baseline is the versioned Week 2 Day 4 CSV. Its Git blob is <code>49142a2a88712e602b623093fac1ffc2b4844c67</code>.</p>
+<table><thead><tr><th scope="col">Check</th><th scope="col">GX expectation</th><th scope="col">Baseline</th><th scope="col">Injected</th><th scope="col">Unexpected rows</th></tr></thead>
+<tbody><tr><th scope='row'>Ordered schema</th><td>ExpectTableColumnsToMatchOrderedList</td><td>Pass</td><td class="pass">Pass</td><td></td></tr><tr><th scope='row'>Snapshot row count</th><td>ExpectTableRowCountToEqual</td><td>Pass</td><td class="pass">Pass</td><td></td></tr><tr><th scope='row'>GOOG present</th><td>ExpectColumnValuesToNotBeNull</td><td>Pass</td><td class="fail">Fail</td><td>1</td></tr><tr><th scope='row'>Date unique</th><td>ExpectColumnValuesToBeUnique</td><td>Pass</td><td class="fail">Fail</td><td>2</td></tr><tr><th scope='row'>Date format</th><td>ExpectColumnValuesToMatchRegex</td><td>Pass</td><td class="pass">Pass</td><td>0</td></tr><tr><th scope='row'>AAPL positive</th><td>ExpectColumnValuesToBeBetween</td><td>Pass</td><td class="fail">Fail</td><td>1</td></tr><tr><th scope='row'>AMZN positive</th><td>ExpectColumnValuesToBeBetween</td><td>Pass</td><td class="pass">Pass</td><td>0</td></tr><tr><th scope='row'>Weekly label</th><td>ExpectColumnValuesToBeInSet</td><td>Pass</td><td class="pass">Pass</td><td>0</td></tr></tbody></table>
+<p>Injected changes were a missing GOOG value on 2018-02-26, a repeated date replacing 2018-03-12, and AAPL set to −1 on 2018-03-26. The uniqueness check flags both occurrences of the repeated date.</p>
+<p><strong>Release decision.</strong> Baseline accepted for the historical dashboard. The deliberately corrupted batch is rejected.</p>
+<p>Rerun with <code>python validate.py</code> and the bundled <code>baseline.csv</code>. See the contract and scorecard for separate historical coverage and provenance checks.</p></main></html>

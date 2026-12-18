@@ -1,0 +1,38 @@
+contract_version: 1.0.0
+id: weekly-stock-index-snapshot
+status: draft
+producer: Navin A.
+consumer: BI dashboard
+source:
+  artifact: baseline.csv
+  upstream_path: week2/day4/cleaned_dataset.csv
+  repository_ref: 23ad2f98c714ad5290f40e5b8158dd799a10aae3
+  git_blob_sha: 49142a2a88712e602b623093fac1ffc2b4844c67
+  origin: Plotly Express stocks sample, cleaned in Week 2 Day 4
+delivery:
+  format: csv
+  cadence: static snapshot
+  observation_frequency: weekly
+  first_date: '2018-01-01'
+  last_date: '2019-12-30'
+  expected_rows: 105
+  freshness_sla: 'N/A for versioned historical snapshot'
+  on_validation_failure: quarantine batch and notify producer; retain last accepted dashboard snapshot
+schema:
+  primary_key: date
+  columns:
+    - {name: date, type: date, format: YYYY-MM-DD, required: true, pii: false}
+    - {name: GOOG, type: number, required: true, exclusive_minimum: 0, pii: false}
+    - {name: AAPL, type: number, required: true, exclusive_minimum: 0, pii: false}
+    - {name: AMZN, type: number, required: true, exclusive_minimum: 0, pii: false}
+    - {name: frequency, type: string, required: true, allowed: [weekly], pii: false}
+quality:
+  minimum_required_completeness_pct: 100
+  minimum_unique_date_pct: 100
+  minimum_gx_pass_pct: 100
+  additional_release_checks: [calendar_dates, positive_finite_index_values, weekly_grid]
+classification:
+  dataset: public non-personal market sample
+  field_review: date is a market observation date; GOOG, AAPL and AMZN are company indices; frequency is cadence
+  masking_for_this_schema: none
+  future_pii: reject schema drift and classify before ingestion; remove direct identifiers from BI exports and tokenise join keys only when needed using a restricted mapping
