@@ -1,0 +1,4 @@
+great_expectations==1.25.0
+pandas==2.2.3
+reportlab>=4,<5
+PyYAML>=6,<7
