@@ -1,0 +1,109 @@
+Order ID,Order Date,Region,Category,Product,Units,Revenue,COGS
+1,2026-01-10,North,Electronics,Headphones,7,16800.00,12096.00
+2,2026-01-23,North,Electronics,Keyboard,7,10500.00,7560.00
+3,2026-01-01,North,Electronics,Monitor,6,62100.00,44712.00
+4,2026-01-21,North,Furniture,Desk,2,17800.00,11036.00
+5,2026-01-17,North,Furniture,Chair,7,36400.00,22568.00
+6,2026-01-14,North,Furniture,Bookshelf,5,32000.00,19840.00
+7,2026-01-12,North,Office Supplies,Notebook,1,152.00,77.52
+8,2026-01-13,North,Office Supplies,Desk Organizer,1,520.00,265.20
+9,2026-01-21,North,Office Supplies,Pen Set,7,1960.00,999.60
+10,2026-01-13,South,Electronics,Headphones,1,2400.00,1728.00
+11,2026-01-17,South,Electronics,Keyboard,6,9000.00,6480.00
+12,2026-01-15,South,Electronics,Monitor,3,34500.00,24840.00
+13,2026-01-18,South,Furniture,Desk,5,44500.00,27590.00
+14,2026-01-24,South,Furniture,Chair,2,9880.00,6125.60
+15,2026-01-17,South,Furniture,Bookshelf,5,30400.00,18848.00
+16,2026-01-12,South,Office Supplies,Notebook,3,480.00,244.80
+17,2026-01-14,South,Office Supplies,Desk Organizer,2,884.00,450.84
+18,2026-01-20,South,Office Supplies,Pen Set,6,1680.00,856.80
+19,2026-01-17,East,Electronics,Headphones,4,8160.00,5875.20
+20,2026-01-05,East,Electronics,Keyboard,6,9000.00,6480.00
+21,2026-01-17,East,Electronics,Monitor,6,62100.00,44712.00
+22,2026-01-21,East,Furniture,Desk,3,24030.00,14898.60
+23,2026-01-13,East,Furniture,Chair,4,20800.00,12896.00
+24,2026-01-19,East,Furniture,Bookshelf,1,5440.00,3372.80
+25,2026-01-24,East,Office Supplies,Notebook,1,160.00,81.60
+26,2026-01-18,East,Office Supplies,Desk Organizer,7,3458.00,1763.58
+27,2026-01-03,East,Office Supplies,Pen Set,3,840.00,428.40
+28,2026-01-13,West,Electronics,Headphones,6,12960.00,9331.20
+29,2026-01-08,West,Electronics,Keyboard,1,1425.00,1026.00
+30,2026-01-20,West,Electronics,Monitor,6,58650.00,42228.00
+31,2026-01-08,West,Furniture,Desk,6,53400.00,33108.00
+32,2026-01-04,West,Furniture,Chair,4,17680.00,10961.60
+33,2026-01-22,West,Furniture,Bookshelf,3,19200.00,11904.00
+34,2026-01-05,West,Office Supplies,Notebook,3,432.00,220.32
+35,2026-01-03,West,Office Supplies,Desk Organizer,4,1976.00,1007.76
+36,2026-01-11,West,Office Supplies,Pen Set,2,504.00,257.04
+37,2026-02-01,North,Electronics,Headphones,2,4080.00,2937.60
+38,2026-02-19,North,Electronics,Keyboard,5,7500.00,5400.00
+39,2026-02-10,North,Electronics,Monitor,7,72450.00,52164.00
+40,2026-02-22,North,Furniture,Desk,4,33820.00,20968.40
+41,2026-02-16,North,Furniture,Chair,3,15600.00,9672.00
+42,2026-02-22,North,Furniture,Bookshelf,6,36480.00,22617.60
+43,2026-02-06,North,Office Supplies,Notebook,2,288.00,146.88
+44,2026-02-19,North,Office Supplies,Desk Organizer,1,442.00,225.42
+45,2026-02-12,North,Office Supplies,Pen Set,5,1190.00,606.90
+46,2026-02-24,South,Electronics,Headphones,6,14400.00,10368.00
+47,2026-02-02,South,Electronics,Keyboard,4,6000.00,4320.00
+48,2026-02-17,South,Electronics,Monitor,5,57500.00,41400.00
+49,2026-02-01,South,Furniture,Desk,7,59185.00,36694.70
+50,2026-02-08,South,Furniture,Chair,7,32760.00,20311.20
+51,2026-02-13,South,Furniture,Bookshelf,2,10880.00,6745.60
+52,2026-02-17,South,Office Supplies,Notebook,4,640.00,326.40
+53,2026-02-01,South,Office Supplies,Desk Organizer,2,988.00,503.88
+54,2026-02-02,South,Office Supplies,Pen Set,4,1008.00,514.08
+55,2026-02-02,East,Electronics,Headphones,1,2400.00,1728.00
+56,2026-02-17,East,Electronics,Keyboard,2,3000.00,2160.00
+57,2026-02-09,East,Electronics,Monitor,4,46000.00,33120.00
+58,2026-02-04,East,Furniture,Desk,4,32040.00,19864.80
+59,2026-02-24,East,Furniture,Chair,3,15600.00,9672.00
+60,2026-02-15,East,Furniture,Bookshelf,7,44800.00,27776.00
+61,2026-02-15,East,Office Supplies,Notebook,5,720.00,367.20
+62,2026-02-13,East,Office Supplies,Desk Organizer,5,2340.00,1193.40
+63,2026-02-04,East,Office Supplies,Pen Set,6,1680.00,856.80
+64,2026-02-09,West,Electronics,Headphones,7,15960.00,11491.20
+65,2026-02-07,West,Electronics,Keyboard,7,10500.00,7560.00
+66,2026-02-22,West,Electronics,Monitor,1,9775.00,7038.00
+67,2026-02-23,West,Furniture,Desk,4,35600.00,22072.00
+68,2026-02-08,West,Furniture,Chair,1,5200.00,3224.00
+69,2026-02-09,West,Furniture,Bookshelf,6,38400.00,23808.00
+70,2026-02-10,West,Office Supplies,Notebook,2,320.00,163.20
+71,2026-02-15,West,Office Supplies,Desk Organizer,7,3458.00,1763.58
+72,2026-02-02,West,Office Supplies,Pen Set,6,1512.00,771.12
+73,2026-03-22,North,Electronics,Headphones,4,9120.00,6566.40
+74,2026-03-09,North,Electronics,Keyboard,7,9975.00,7182.00
+75,2026-03-01,North,Electronics,Monitor,6,65550.00,47196.00
+76,2026-03-20,North,Furniture,Desk,3,22695.00,14070.90
+77,2026-03-09,North,Furniture,Chair,8,41600.00,25792.00
+78,2026-03-03,North,Furniture,Bookshelf,4,25600.00,15872.00
+79,2026-03-06,North,Office Supplies,Notebook,6,912.00,465.12
+80,2026-03-19,North,Office Supplies,Desk Organizer,6,2964.00,1511.64
+81,2026-03-18,North,Office Supplies,Pen Set,4,1064.00,542.64
+82,2026-03-01,South,Electronics,Headphones,8,18240.00,13132.80
+83,2026-03-20,South,Electronics,Keyboard,3,3825.00,2754.00
+84,2026-03-07,South,Electronics,Monitor,7,68425.00,49266.00
+85,2026-03-12,South,Furniture,Desk,6,45390.00,28141.80
+86,2026-03-15,South,Furniture,Chair,6,29640.00,18376.80
+87,2026-03-23,South,Furniture,Bookshelf,8,51200.00,31744.00
+88,2026-03-07,South,Office Supplies,Notebook,6,912.00,465.12
+89,2026-03-25,South,Office Supplies,Desk Organizer,5,2600.00,1326.00
+90,2026-03-04,South,Office Supplies,Pen Set,3,798.00,406.98
+91,2026-03-23,East,Electronics,Headphones,4,9600.00,6912.00
+92,2026-03-24,East,Electronics,Keyboard,4,6000.00,4320.00
+93,2026-03-15,East,Electronics,Monitor,5,57500.00,41400.00
+94,2026-03-01,East,Furniture,Desk,2,17800.00,11036.00
+95,2026-03-12,East,Furniture,Chair,3,15600.00,9672.00
+96,2026-03-08,East,Furniture,Bookshelf,2,12800.00,7936.00
+97,2026-03-10,East,Office Supplies,Notebook,5,680.00,346.80
+98,2026-03-08,East,Office Supplies,Desk Organizer,4,2080.00,1060.80
+99,2026-03-14,East,Office Supplies,Pen Set,7,1960.00,999.60
+100,2026-03-22,West,Electronics,Headphones,2,4800.00,3456.00
+101,2026-03-20,West,Electronics,Keyboard,2,3000.00,2160.00
+102,2026-03-04,West,Electronics,Monitor,6,62100.00,44712.00
+103,2026-03-05,West,Furniture,Desk,6,53400.00,33108.00
+104,2026-03-26,West,Furniture,Chair,7,36400.00,22568.00
+105,2026-03-15,West,Furniture,Bookshelf,3,18240.00,11308.80
+106,2026-03-19,West,Office Supplies,Notebook,3,432.00,220.32
+107,2026-03-09,West,Office Supplies,Desk Organizer,3,1404.00,716.04
+108,2026-03-02,West,Office Supplies,Pen Set,6,1512.00,771.12
