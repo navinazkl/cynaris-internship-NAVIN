@@ -1,7 +1,9 @@
 # Week 3 Day 4 — Looker Studio
 
-The **Retail Sales Overview** report is connected to Google Sheets. It uses 72 monthly region/category groups derived from 216 simulated retail orders. It shows a revenue scorecard, revenue by region, a monthly time series, category mix and a category revenue table. The report includes date-range and region controls and a custom navy and teal palette.
+[Open Retail Sales Overview (view only)](https://datastudio.google.com/s/nDxjNoQmuck)
 
-The unfiltered scorecard showed INR 4,262,623. The sheet contains 216 orders and 1,084 units. Revenue, orders and units are summed across the selected groups. The date control applies to month-start records.
+![Dashboard capture from the Data Studio report](dashboard.png)
 
-**Public report link and screenshot:** Pending first-time Data Studio account setup and publishing.
+The report uses a live Google Sheets source with 72 monthly region/category groups from 216 simulated retail orders. It includes a revenue scorecard, regional bar chart, monthly line chart, category pie chart and detail table. Date-range and region controls filter the report. The custom theme uses navy and teal.
+
+Unfiltered revenue is INR 4,262,623, with 216 orders and 1,084 units in the source data. The date dimension uses month-start records. The [source CSV](retail_sales_monthly.csv) contains only synthetic data.
