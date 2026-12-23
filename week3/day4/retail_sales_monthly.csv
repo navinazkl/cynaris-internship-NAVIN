@@ -1,0 +1,73 @@
+Month Start,Region,Category,Orders,Units,Revenue
+2026-01-01,East,Electronics,3,16,79260.00
+2026-01-01,East,Furniture,3,8,50270.00
+2026-01-01,East,Office Supplies,3,11,4458.00
+2026-01-01,North,Electronics,3,20,89400.00
+2026-01-01,North,Furniture,3,14,86200.00
+2026-01-01,North,Office Supplies,3,9,2632.00
+2026-01-01,South,Electronics,3,10,45900.00
+2026-01-01,South,Furniture,3,12,84780.00
+2026-01-01,South,Office Supplies,3,11,3044.00
+2026-01-01,West,Electronics,3,13,73035.00
+2026-01-01,West,Furniture,3,13,90280.00
+2026-01-01,West,Office Supplies,3,9,2912.00
+2026-02-01,East,Electronics,3,7,51400.00
+2026-02-01,East,Furniture,3,14,92440.00
+2026-02-01,East,Office Supplies,3,16,4740.00
+2026-02-01,North,Electronics,3,14,84030.00
+2026-02-01,North,Furniture,3,13,85900.00
+2026-02-01,North,Office Supplies,3,8,1920.00
+2026-02-01,South,Electronics,3,15,77900.00
+2026-02-01,South,Furniture,3,16,102825.00
+2026-02-01,South,Office Supplies,3,10,2636.00
+2026-02-01,West,Electronics,3,15,36235.00
+2026-02-01,West,Furniture,3,11,79200.00
+2026-02-01,West,Office Supplies,3,15,5290.00
+2026-03-01,East,Electronics,3,13,73100.00
+2026-03-01,East,Furniture,3,7,46200.00
+2026-03-01,East,Office Supplies,3,16,4720.00
+2026-03-01,North,Electronics,3,17,84645.00
+2026-03-01,North,Furniture,3,15,89895.00
+2026-03-01,North,Office Supplies,3,16,4940.00
+2026-03-01,South,Electronics,3,18,90490.00
+2026-03-01,South,Furniture,3,20,126230.00
+2026-03-01,South,Office Supplies,3,14,4310.00
+2026-03-01,West,Electronics,3,10,69900.00
+2026-03-01,West,Furniture,3,16,108040.00
+2026-03-01,West,Office Supplies,3,12,3348.00
+2026-04-01,East,Electronics,3,15,104900.00
+2026-04-01,East,Furniture,3,17,93480.00
+2026-04-01,East,Office Supplies,3,16,5014.00
+2026-04-01,North,Electronics,3,17,82100.00
+2026-04-01,North,Furniture,3,18,111020.00
+2026-04-01,North,Office Supplies,3,17,5152.00
+2026-04-01,South,Electronics,3,14,73590.00
+2026-04-01,South,Furniture,3,11,66800.00
+2026-04-01,South,Office Supplies,3,16,4942.00
+2026-04-01,West,Electronics,3,16,69335.00
+2026-04-01,West,Furniture,3,18,120280.00
+2026-04-01,West,Office Supplies,3,20,6680.00
+2026-05-01,East,Electronics,3,16,50240.00
+2026-05-01,East,Furniture,3,14,81215.00
+2026-05-01,East,Office Supplies,3,15,4278.00
+2026-05-01,North,Electronics,3,20,117200.00
+2026-05-01,North,Furniture,3,19,127060.00
+2026-05-01,North,Office Supplies,3,14,3168.00
+2026-05-01,South,Electronics,3,19,81980.00
+2026-05-01,South,Furniture,3,14,96350.00
+2026-05-01,South,Office Supplies,3,18,4788.00
+2026-05-01,West,Electronics,3,11,45855.00
+2026-05-01,West,Furniture,3,15,98995.00
+2026-05-01,West,Office Supplies,3,16,5524.00
+2026-06-01,East,Electronics,3,20,68545.00
+2026-06-01,East,Furniture,3,23,126565.00
+2026-06-01,East,Office Supplies,3,17,4766.00
+2026-06-01,North,Electronics,3,20,94590.00
+2026-06-01,North,Furniture,3,22,143980.00
+2026-06-01,North,Office Supplies,3,19,5916.00
+2026-06-01,South,Electronics,3,10,57475.00
+2026-06-01,South,Furniture,3,22,145580.00
+2026-06-01,South,Office Supplies,3,17,4880.00
+2026-06-01,West,Electronics,3,15,88275.00
+2026-06-01,West,Furniture,3,19,113400.00
+2026-06-01,West,Office Supplies,3,20,6200.00
